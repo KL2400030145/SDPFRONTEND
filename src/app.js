@@ -1,4 +1,5 @@
-const apiBase = 'http://localhost:8080/api';
+const backendUrl = import.meta.env.VITE_BACKEND_URL || 'http://localhost:8080';
+const apiBase = `${backendUrl}/api`;
 const app = document.getElementById('app');
 let auth = {
   token: localStorage.getItem('authToken'),
